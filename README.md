@@ -1,81 +1,189 @@
-<!-- Header -->
+<!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
 <p align="center">
-  <!-- <img src="src/header.png" alt="Banner" /> -->
+  <img src="src/header.png" alt="German Moreno — Developer" width="620" />
 </p>
 
-<!-- About Me -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-Student%20of%20Systems%20Engineering-blue" alt="Role">
-  <img src="https://img.shields.io/badge/Location-Colombia-green" alt="Location">
+  <img src="https://img.shields.io/badge/Systems%20Engineering-Student-A0522D?style=flat-square&labelColor=FDFBF7" alt="Role" />
+  <img src="https://img.shields.io/badge/Based%20in-Colombia-8A9A5B?style=flat-square&labelColor=FDFBF7" alt="Location" />
+  <img src="https://img.shields.io/badge/Open%20to-Collaboration-C9A88A?style=flat-square&labelColor=FDFBF7" alt="Status" />
+  <a href="https://github.com/P4N77">
+    <img src="https://komarev.com/ghpvc/?username=P4N77&label=Profile%20views&color=A0522D&style=flat-square" alt="Profile views" />
+  </a>
 </p>
 
-<!-- Introduction -->
+<!-- ═══════════════════════════════ TYPING ════════════════════════════════ -->
 <p align="center">
-  Welcome to my GitHub profile! I’m passionate about technology and eager to learn more about software development. I am currently pursuing a degree in Systems Engineering and am excited about applying my skills to real-world problems.
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=30&pause=1000&color=A0522D&center=true&vCenter=true&width=680&height=60&lines=Software+Developer+%26+Lifelong+Learner;Building+with+Laravel%2C+Vue+%26+React;Turning+ideas+into+elegant+code" alt="Typing SVG" />
+  </a>
 </p>
 
-<!-- Current Work -->
-### 🔭 I’m currently working on:
-- Develop a web application using React and Node.js.
-- Develop a web application using Laravel and Vue.js.
-- doing my internship related to software development.
+---
 
-<!-- Learning -->
-### 🌱 I’m currently learning:
-- Algorithms and data structures.
-- Laravel & Vue.js.
-- Python & Django.
-- Networking.
+<!-- ═══════════════════════════════ ABOUT ═════════════════════════════════ -->
+### 🌿 About Me
 
-<!-- Collaboration -->
-### 👯 I’m looking to collaborate on:
-- Projects in collaboration with other developers.
-- Personal and learning projects.
+> Welcome to my corner of GitHub. I'm a **Systems Engineering** student from Colombia, passionate about
+> crafting clean, thoughtful software. I love turning real-world problems into elegant solutions — and
+> I'm always eager to learn something new along the way.
 
-<!-- Help -->
-### 🤔 I’m looking for help with:
-- Understanding advanced topics in machine learning and AI.
-- Improving my coding skills in Python, PHP and JavaScript.
+<table>
+<tr>
+<td valign="top" width="50%">
 
-<!-- Contact -->
-### 💬 Ask me about:
-- Web development with React and Node.js.
-- Best practices in software engineering.
+**🔭 Currently working on**
+- Web app with **React** & **Node.js**
+- Web app with **Laravel** & **Vue.js**
+- My **software development internship**
 
+**🌱 Currently learning**
+- Algorithms & data structures
+- Laravel · Vue.js · Python · Django
+- Computer networking
 
+</td>
+<td valign="top" width="50%">
+
+**👯 Looking to collaborate on**
+- Open-source & team projects
+- Personal and learning projects
+
+**💬 Ask me about**
+- Web development (React / Node.js / Laravel)
+- Best practices in software engineering
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ═══════════════════════════════ TECH STACK ════════════════════════════ -->
 <div align="center">
-  
-# 💻 Tech Stack:
+
+### 💻 Tech Stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=cpp,cs,java,js,ts,php,python,dart,html,css&theme=light)
+
+**Frameworks & Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=react,vue,angular,nextjs,tailwind,bootstrap,sass,vite,threejs&theme=light)
+
+**Backend & Mobile**
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,symfony,spring,django,flutter,electron&theme=light)
+
+**Databases & Cloud**
+
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase,aws&theme=light)
+
+**Tools & Design**
+
+![Tools](https://skillicons.dev/icons?i=git,github,postman,notion,figma,blender,nginx,unity,godot,npm,pnpm&theme=light)
+
 </div>
+
+---
+
+<!-- ═══════════════════════════════ PROJECTS ══════════════════════════════ -->
 <div align="center">
-  
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+
+### 🗂️ Featured Projects
+
+<a href="https://github.com/P4N77/module-generator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=P4N77&repo=module-generator&title_color=A0522D&icon_color=8A9A5B&text_color=6B5B4D&bg_color=FDFBF7&hide_border=true" alt="module-generator" />
+</a>
+<a href="https://github.com/P4N77/task_manager">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=P4N77&repo=task_manager&title_color=A0522D&icon_color=8A9A5B&text_color=6B5B4D&bg_color=FDFBF7&hide_border=true" alt="task_manager" />
+</a>
+<br/>
+<a href="https://github.com/P4N77/proyecto_django">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=P4N77&repo=proyecto_django&title_color=A0522D&icon_color=8A9A5B&text_color=6B5B4D&bg_color=FDFBF7&hide_border=true" alt="proyecto_django" />
+</a>
+<a href="https://github.com/P4N77/agencia_viajes">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=P4N77&repo=agencia_viajes&title_color=A0522D&icon_color=8A9A5B&text_color=6B5B4D&bg_color=FDFBF7&hide_border=true" alt="agencia_viajes" />
+</a>
+
 </div>
 
+---
 
+<!-- ═══════════════════════════════ STATS ═════════════════════════════════ -->
 <div align="center">
-  
-# 📊 GitHub Stats:
+
+### 📊 GitHub Analytics
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=P4N77&show_icons=true&hide_border=true&title_color=A0522D&icon_color=8A9A5B&text_color=6B5B4D&bg_color=FDFBF7&include_all_commits=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P4N77&layout=compact&hide_border=true&title_color=A0522D&text_color=6B5B4D&bg_color=FDFBF7&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=P4N77&hide_border=true&background=FDFBF7&stroke=E0D5C7&ring=A0522D&fire=A0522D&currStreakLabel=A0522D&sideLabels=6B5B4D&currStreakNum=5C5048&sideNums=5C5048&dates=A89A8C&titleColor=A0522D" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=P4N77&bg_color=FDFBF7&color=6B5B4D&line=A0522D&point=8A9A5B&area=true&area_color=C9A88A&title_color=A0522D&hide_border=true" alt="Activity Graph" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=P4N77&theme=flat&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="Trophies" />
+
 </div>
+
+---
+
+<!-- ═══════════════════════════════ WAKATIME ══════════════════════════════ -->
 <div align="center">
-  
-![](https://github-readme-stats.vercel.app/api?username=P4N77&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=P4N77&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=P4N77&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### ⏱️ Weekly Coding Breakdown
+
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=P4N77&hide_border=true&title_color=A0522D&text_color=6B5B4D&bg_color=FDFBF7&layout=compact" alt="WakaTime Stats" />
+
 </div>
 
-<img src="https://raw.githubusercontent.com/P4N77/P4N77/output/snake.svg" alt="Snake animation" />
+<!--
+  ════════════════════════ OPTIONAL EXTRA (requires setup) ════════════════════════
 
+  🎵 SPOTIFY — NOW PLAYING
+  Requires deploying the "novatorem" service and connecting your Spotify account.
+  Guide: https://github.com/novatorem/novatorem  (5-min Vercel deploy)
+  Once deployed, uncomment and replace the URL with your own instance:
 
+  <div align="center">
+    <a href="https://open.spotify.com/user/YOUR_ID">
+      <img src="https://YOUR-NOVATOREM-INSTANCE.vercel.app/api/spotify" alt="Spotify Now Playing" />
+    </a>
+  </div>
+-->
 
+---
 
-### 📫 How to reach me:
-- [LinkedIn](https://www.linkedin.com/in/german-morenodev/)
-- [Email](mailto:your-german.dev77@gmail.com)
+<!-- ═══════════════════════════════ CONNECT ═══════════════════════════════ -->
+<div align="center">
 
+### 📫 Let's Connect
 
-<!-- Footer -->
-<p align="center">
-  <img src="https://img.shields.io/github/followers/your-github-username?style=social" alt="Follow">
-  <img src="https://img.shields.io/github/stars/your-github-username?style=social" alt="Stars">
-</p>
+<a href="https://www.linkedin.com/in/german-morenodev/">
+  <img src="https://img.shields.io/badge/LinkedIn-A0522D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:german.dev77@gmail.com">
+  <img src="https://img.shields.io/badge/Email-8A9A5B?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/P4N77">
+  <img src="https://img.shields.io/badge/GitHub-6B5B4D?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<p><i>“Simplicity is the ultimate sophistication.”</i></p>
+
+<img src="https://img.shields.io/github/followers/P4N77?style=social" alt="Followers" />
+<img src="https://img.shields.io/github/stars/P4N77?style=social&label=Stars" alt="Stars" />
+
+</div>
+
+<!-- ═══════════════════════════════ FOOTER ════════════════════════════════ -->
+<div align="right">
+  <img src="src/footer.png" alt="" width="300" />
+</div>
