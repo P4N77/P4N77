@@ -95,7 +95,7 @@ with **Laravel 12, Vue 3 and Inertia.js**.
 ### GitHub activity
 
 <p align="center">
-  <img src="metrics.svg" alt="GitHub metrics" width="100%" />
+  <img src="metrics.svg" alt="GitHub metrics" width="480" />
 </p>
 
 <!-- ═══════════════════════════════ FOOTER ════════════════════════════════ -->
